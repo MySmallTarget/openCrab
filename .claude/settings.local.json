@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(bun run:*)",
+      "Bash(bun test:*)",
+      "Bash(node --check \"E:/workspase/opencode-dev/opencode-dev/packages/opencode/bin/opencode\")",
+      "Bash(node --check \"E:/workspase/opencode-dev/opencode-dev/packages/opencode/script/postinstall.mjs\")",
+      "Bash(bun --print \"await import\\(''E:/workspase/opencode-dev/opencode-dev/packages/opencode/script/publish.ts''\\)\")"
+    ]
+  }
+}
